@@ -109,10 +109,20 @@ int main()
                 }
                 break;
             case 6:
-                cout << "필살기를 사용했습니다!" << endl;
+                if (stat[1] > 50)
+                {
+                    stat[1] /= 2;
+                    cout << "* 스킬을 사용하여 MP가 50 소모되었습니다." << endl;
+                    cout << "현재 MP: " << stat[1] << endl;
+                }
+                else
+                {
+                    cout << "스킬 사용이 불가합니다." << endl;
+                }
                 break;
             case 7:
-                cout << "스탯 괄리 시스템을 종료합니다."<< endl;
+                cout << "스탯 관리 시스템을 종료합니다."<< endl;
+                return 0;
             default:    /* 빈칸 11: 정해진 case 외의 모든 경우 */
                 cout << "다시 입력해주세요." << endl;
             break;
